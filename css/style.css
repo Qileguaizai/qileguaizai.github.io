@@ -411,6 +411,42 @@ a:hover, a:active {
   padding: 0 0 0 10px;
 }
 
+.page-like {
+  position: absolute;
+  top: 0;
+  right: 30px;
+  display: flex;
+  align-items: center;
+  height: 60px;
+  z-index: 4;
+}
+.blog-like__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 0;
+  border: 0;
+  background: transparent;
+  color: #8a8a8a;
+  font: inherit;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+.blog-like__button:hover:not(:disabled) {
+  color: #4786d6;
+}
+.blog-like__button:disabled {
+  cursor: default;
+  opacity: 0.75;
+}
+.blog-like__button.is-liked {
+  color: #e07a7a;
+}
+.blog-like__count {
+  min-width: 1.5em;
+  text-align: right;
+}
+
 .reblog-button {
   float: right;
   padding: 0;
